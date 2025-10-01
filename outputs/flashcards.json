@@ -1,0 +1,548 @@
+[
+  {
+    "page_num": 2,
+    "flashcards": [
+      {
+        "question": "What are the key differences in action potential phases between pacemaker cells and contractile myocytes?",
+        "answer": "Pacemaker cells have a restless membrane potential and a slow Phase 4 prepotential driven by Na+ (funny channels) and Ca2+ (T-type), with depolarization (Phase 0) primarily by Ca2+ (L-type). Contractile myocytes have a stable resting potential (-90mV) and a rapid depolarization (Phase 0) driven by Na+ influx, followed by a plateau phase (Phase 2) due to balanced Ca2+ influx and K+ efflux."
+      },
+      {
+        "question": "Describe the path of electrical conduction through the heart and the relative speeds of different components.",
+        "answer": "The impulse originates in the SA node, spreads through the atria, reaches the AV node (where it's delayed), then travels down the Bundle of His, through the left and right bundle branches, and finally to the Purkinje fibers, which rapidly distribute it to the ventricles. Conduction speed: His-Purkinje > Atria > Ventricles > AV node."
+      },
+      {
+        "question": "What do the P wave, QRS complex, and T wave represent on an electrocardiogram (ECG)?",
+        "answer": "The P wave represents atrial depolarization. The QRS complex represents ventricular depolarization. The T wave represents ventricular repolarization."
+      }
+    ]
+  },
+  {
+    "page_num": 3,
+    "flashcards": [
+      {
+        "question": "What is the normal duration of a cardiac cycle and its components (systole/diastole) at rest?",
+        "answer": "The normal cardiac cycle (Tcc) is 0.8 seconds, with ventricular systole (S) lasting 0.3 seconds and ventricular diastole (D) lasting 0.5 seconds."
+      },
+      {
+        "question": "How is Ejection Fraction (EF) calculated, and what are typical values for EDV, ESV, and SV?",
+        "answer": "EF = SV / EDV. Typical values are EDV = 120ml, ESV = 50ml, and SV = 70ml, resulting in an EF of approximately 60%."
+      },
+      {
+        "question": "What causes the S4 heart sound, and what is its clinical significance?",
+        "answer": "S4 is caused by atrial contraction against a stiff, non-compliant ventricle (e.g., in hypertension or ventricular hypertrophy). It is always considered pathological."
+      },
+      {
+        "question": "What are the characteristic P-V loop changes seen in Aortic Regurgitation?",
+        "answer": "Aortic Regurgitation is characterized by no true isovolumetric phase, increased EDV, increased SV, and loss of the dicrotic notch."
+      }
+    ]
+  },
+  {
+    "page_num": 4,
+    "flashcards": [
+      {
+        "question": "What is Cardiac Output (CO) and its primary formula?",
+        "answer": "Cardiac Output is the volume of blood pumped by each ventricle per minute. Its primary formula is CO = Stroke Volume (SV) x Heart Rate (HR)."
+      },
+      {
+        "question": "What are the three main factors that determine Stroke Volume (SV) and thus Cardiac Output?",
+        "answer": "The three main factors are Preload (venous return/EDV), Contractility (intrinsic health of the myocardium), and Afterload (systemic vascular resistance/aortic pressure)."
+      },
+      {
+        "question": "How does autoregulation work, and what is unique about pulmonary autoregulation?",
+        "answer": "Autoregulation is the process by which blood flow to an organ remains constant over a wide range of perfusion pressures. Uniquely, alveolar hypoxia causes vasoconstriction in the lungs, directing blood to well-ventilated areas, whereas in other organs, hypoxia causes vasodilation."
+      },
+      {
+        "question": "What is the Cardiac Index, and why is it preferred for assessing cardiovascular function?",
+        "answer": "The Cardiac Index (C.I.) is Cardiac Output divided by Body Surface Area (CO / BSA), typically 2.8 - 3.2 L/min/m². It is preferred for assessing cardiovascular function because it normalizes cardiac output to body size, providing a more accurate comparison across individuals."
+      }
+    ]
+  },
+  {
+    "page_num": 5,
+    "flashcards": [
+      {
+        "question": "What is the primary function of arterioles in the circulatory system?",
+        "answer": "Arterioles are known as \"resistance vessels\" and primarily function to regulate blood flow by adjusting resistance, contributing the maximum Systemic Vascular Resistance (SVR)."
+      },
+      {
+        "question": "What are the four Starling forces that determine fluid movement across capillary membranes?",
+        "answer": "The four Starling forces are: capillary hydrostatic pressure (Pc), interstitial hydrostatic pressure (Pi), plasma oncotic pressure (πc), and interstitial fluid oncotic pressure (πi)."
+      },
+      {
+        "question": "According to Poiseuille-Hagen's law, how does the radius of a blood vessel affect its resistance to blood flow?",
+        "answer": "Resistance (R) is inversely proportional to the fourth power of the vessel's radius (R ∝ 1/r^4). A small change in radius has a significant impact on resistance."
+      }
+    ]
+  },
+  {
+    "page_num": 6,
+    "flashcards": [
+      {
+        "question": "What is Mean Arterial Pressure (MAP) and its normal range?",
+        "answer": "MAP is defined as DBP + 1/3 PP (Pulse Pressure). Normal mean arterial pressure is 93 - 100 mmHg."
+      },
+      {
+        "question": "Describe the five phases of Korotkoff sounds and what they represent.",
+        "answer": "Phase 1: Tapping sound (represents SBP). Phase 2: Murmur-like. Phase 3: Crisp and crystal clear. Phase 4: Muffled. Phase 5: Disappearance (represents DBP)."
+      },
+      {
+        "question": "How does Laplace's Law apply to capillaries and aortic aneurysms?",
+        "answer": "For cylindrical cavities (ΔP = T/R), Laplace's Law states that tension (T) is proportional to pressure (ΔP) and radius (R). Capillaries have a small radius, resulting in less wall tension and preventing rupture. Aortic aneurysms involve increased radius, which significantly increases wall tension, raising the risk of rupture."
+      },
+      {
+        "question": "Outline the immediate/neural mechanism of blood pressure regulation via the baroreceptor reflex when BP increases.",
+        "answer": "Increased BP (stimulus) causes increased stretch in carotid sinus and aortic arch baroreceptors. Afferent signals via IX (Herring's N.) and X (Cyan's N.) nerves go to the Medulla (NTS). This activates the PSNS and inhibits the SNS, leading to decreased BP and HR."
+      }
+    ]
+  },
+  {
+    "page_num": 7,
+    "flashcards": [
+      {
+        "question": "What is the effect of occluding the Common Carotid Artery (CCA) on blood pressure and heart rate, according to carotid sinus baroreceptor experiments?",
+        "answer": "Occlusion of CCA leads to decreased BP at the carotid sinus, which triggers increased SNS activity and decreased PSNS activity, resulting in increased systemic BP and HR."
+      },
+      {
+        "question": "What is the clinical application of carotid massage?",
+        "answer": "Carotid massage is used to treat Paroxysmal Supraventricular Tachycardia (PSVT) by stimulating baroreceptors, which decreases heart rate."
+      },
+      {
+        "question": "What are Mayer waves and Traube Herring waves in blood pressure fluctuation?",
+        "answer": "Mayer waves are BP fluctuations produced corresponding to neural regulation. Traube Herring waves are BP fluctuations produced corresponding to respiration."
+      },
+      {
+        "question": "Describe the Bezold-Jarisch reflex.",
+        "answer": "The Bezold-Jarisch reflex is a bradycardiac reflex triggered by myocardial infarction or serotonin, leading to profound decreases in both blood pressure and heart rate."
+      },
+      {
+        "question": "What is the most potent vasoconstrictor mentioned in the notes?",
+        "answer": "UROTENSIN is mentioned as the most potent vasoconstrictor."
+      },
+      {
+        "question": "What is the primary stimulus for peripheral chemoreceptors and what is their role in BP regulation?",
+        "answer": "Peripheral chemoreceptors (carotid and aortic bodies) are stimulated by increased Pco₂, decreased pH, and decreased Po₂ (< 60 mm Hg). They act as a second line of control for BP regulation, especially when MAP is between 40-70 mmHg."
+      },
+      {
+        "question": "What is the function of Atrial Natriuretic Peptide (ANP) and what stimulates its release?",
+        "answer": "ANP is released from atrial myocytes in response to increased blood volume and atrial pressure. It causes vasodilation, decreases Na⁺ reabsorption in the kidneys, and promotes diuresis, thereby lowering blood pressure."
+      }
+    ]
+  },
+  {
+    "page_num": 9,
+    "flashcards": [
+      {
+        "question": "What are the 5 cardinal symptoms of Cardiovascular System (CVS) disease?",
+        "answer": "Breathlessness, Syncope, Angina (chest pain), Palpitation, and Edema."
+      },
+      {
+        "question": "What is considered the best test in the ER for breathlessness suspected to be due to Heart Failure?",
+        "answer": "G PRO-BNP assay (Brain Natriuretic Peptide), which is specific, prognostic, and provides rapid results (≤ 7 mins)."
+      },
+      {
+        "question": "How is Angina pectoris clinically defined?",
+        "answer": "Chest pain having ⅔ of the following features: 1) Specific site (precordial/substernal), character (heaving/constricting), and radiation (arm/jaw/epigastrium); 2) Worsens on exertion and relieves with rest; 3) Prompt relief with sublingual Nitroglycerin or rest in 5-10 minutes."
+      },
+      {
+        "question": "What is the most common cause of chest pain in the ER, and what is the most dreaded cause?",
+        "answer": "The most common cause of chest pain in the ER is GERD/Gastritis (41% of cases), while the most dreaded cause is Angina."
+      }
+    ]
+  },
+  {
+    "page_num": 10,
+    "flashcards": [
+      {
+        "question": "What is Prinzmetal's Angina and its primary cause?",
+        "answer": "Prinzmetal's Angina (or Variant Angina) is angina caused by coronary vasospasm."
+      },
+      {
+        "question": "What is the drug of choice (DOC) for Prinzmetal's Angina, and what class of drugs should be avoided?",
+        "answer": "The DOC is Vasodilator Calcium Channel Blockers (CCBs), specifically non-DHP types like Verapamil and Diltiazem. Beta-blockers should be avoided as they can worsen symptoms by allowing unopposed alpha action."
+      },
+      {
+        "question": "What is the definition of palpitation?",
+        "answer": "Palpitation is the unpleasant awareness of one's own heartbeat."
+      },
+      {
+        "question": "How is edema graded?",
+        "answer": "Edema is graded as: (1) upto ankle, (2) upto knee, (3) upto hips, and (4) Generalized or Anasarca (most severe)."
+      }
+    ]
+  },
+  {
+    "page_num": 11,
+    "flashcards": [
+      {
+        "question": "How does Loss of Consciousness (LOC) present in Syncope vs. Seizure?",
+        "answer": "Both Syncope and Seizure involve Loss of Consciousness (+)."
+      },
+      {
+        "question": "Define Syncope.",
+        "answer": "Syncope is a transient loss of consciousness due to transient cerebral blood flow."
+      },
+      {
+        "question": "Define Seizure.",
+        "answer": "Seizure is a loss of consciousness due to electrical dys-synchrony of hyperactive neurons (focus)."
+      },
+      {
+        "question": "What is the typical relation of Syncope to posture?",
+        "answer": "Syncope is most commonly observed in an upright posture (e.g., cold g)."
+      },
+      {
+        "question": "What is the typical relation of Seizure to posture?",
+        "answer": "Seizure has no specific relation to posture."
+      },
+      {
+        "question": "What is Stokes-Adams Syndrome?",
+        "answer": "Stokes-Adams Syndrome is a condition causing syncope in all postures."
+      },
+      {
+        "question": "What are the common preceding symptoms of Syncope?",
+        "answer": "Preceding symptoms of Syncope include 'Black out' or 'Tunnel Vision'."
+      },
+      {
+        "question": "What are the common preceding symptoms (prodrome) of Seizure?",
+        "answer": "A prodrome for Seizure often involves an instinct of impending convulsion."
+      },
+      {
+        "question": "Describe the physical state during a Syncope episode.",
+        "answer": "During a Syncope episode, there is physical weakness with a clear sensorium."
+      },
+      {
+        "question": "Describe the physical state during a Seizure episode.",
+        "answer": "During a Seizure episode, there are acute tonic-clonic movements."
+      },
+      {
+        "question": "What are the post-episode symptoms of Syncope?",
+        "answer": "Post-episode symptoms of Syncope include profuse sweating and flushing."
+      },
+      {
+        "question": "What are the post-episode symptoms of Seizure?",
+        "answer": "Post-episode symptoms of Seizure include confusion and headache."
+      },
+      {
+        "question": "What is the risk of incontinence in Syncope?",
+        "answer": "The risk of incontinence in Syncope is rare (usually only with prolonged episodes)."
+      },
+      {
+        "question": "What is the risk of incontinence in Seizure?",
+        "answer": "The risk of incontinence in Seizure is high."
+      },
+      {
+        "question": "Can a patient typically recall a Syncope event?",
+        "answer": "Yes, a patient can typically recall a Syncope event (✓✓✓)."
+      },
+      {
+        "question": "Can a patient typically recall a Seizure event?",
+        "answer": "No, a patient typically cannot recall a Seizure event (X)."
+      },
+      {
+        "question": "What is the 'NEXT TEST' for suspected Syncope?",
+        "answer": "The next test for suspected Syncope is an ECG (to identify a Cardiac Cause)."
+      },
+      {
+        "question": "What is the 'NEXT TEST' for suspected Seizure?",
+        "answer": "The next test for suspected Seizure is an EEG."
+      },
+      {
+        "question": "What are the initial steps if a Cardiovascular System (CVS) disorder is suspected (≥1 symptoms)?",
+        "answer": "If a CVS disorder is suspected, perform a Clinical Examination, ECG, and ECHO with Colored Doppler."
+      },
+      {
+        "question": "What does a Clinical Examination for CVS disorders involve?",
+        "answer": "A Clinical Examination involves non-auscultatory assessments (Pulse, Apex Beat, JVP, Lt. Heart, Rt. Heart) and auscultatory assessments (Heart Sounds, Murmurs)."
+      },
+      {
+        "question": "What is the purpose of an ECG in assessing CVS disorders?",
+        "answer": "An ECG assesses the Conduction System of the Heart and is the best screening and Gold Standard for arrhythmias."
+      },
+      {
+        "question": "What is the purpose of ECHO with Colored Doppler in assessing CVS disorders?",
+        "answer": "ECHO with Colored Doppler assesses Heart Structure and is the best screening and Gold Standard for all structural Heart diseases."
+      },
+      {
+        "question": "What are the main classifications of CVS disorders?",
+        "answer": "CVS disorders are classified as Functional, Structural, and Vascular."
+      },
+      {
+        "question": "Give an example of a Functional CVS disorder.",
+        "answer": "Arrhythmias are an example of a Functional CVS disorder."
+      },
+      {
+        "question": "List examples of Structural CVS disorders.",
+        "answer": "Structural CVS disorders include Congenital defects, Valvular defects, I.E. (Infective Endocarditis), Cardiomyopathies, and Pericardial disorders."
+      },
+      {
+        "question": "List examples of Vascular CVS disorders.",
+        "answer": "Vascular CVS disorders include HTN (Hypertension) and IHD (Ischemic Heart Disease)."
+      },
+      {
+        "question": "What is a common endpoint for many CVS disorders?",
+        "answer": "Heart Failure (H.F.) is a common endpoint for many CVS disorders."
+      }
+    ]
+  },
+  {
+    "page_num": 13,
+    "flashcards": [
+      {
+        "question": "What is the definition of arterial pulse?",
+        "answer": "The arterial pulse is the transmitted waveform of left ventricular contraction."
+      },
+      {
+        "question": "What are the normal ranges for pulse rate and rhythm?",
+        "answer": "Normal pulse rate is 60-100 beats/min. Normal rhythm is regularly regular (sinus rhythm)."
+      },
+      {
+        "question": "List three physiological causes of bradycardia.",
+        "answer": "Physiological causes of bradycardia include: elderly individuals (decreased SAN activity), sleep (decreased SNS tone), and athletes (increased vagal discharge)."
+      },
+      {
+        "question": "What is Relative Bradycardia (Fagetis Sign) and name two infections associated with it?",
+        "answer": "Relative Bradycardia is when the pulse rate does not increase proportionally to body temperature. It is seen in infections like Typhoid fever and Legionella."
+      },
+      {
+        "question": "What is Pulsus Bigemini and its most common cause?",
+        "answer": "Pulsus Bigemini is a regularly irregular rhythm where every alternate pulse is premature and often weaker (x2 > x1). The most common cause is Digoxin toxicity."
+      }
+    ]
+  },
+  {
+    "page_num": 14,
+    "flashcards": [
+      {
+        "question": "What is pulse pressure (PP) and its normal range?",
+        "answer": "Pulse pressure (PP) is the difference between Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP). Its normal range is 30-60 mmHg."
+      },
+      {
+        "question": "What primarily determines pulse pressure?",
+        "answer": "Pulse pressure is primarily determined by Cardiac Output (C.O.), which is calculated as Heart Rate (HR) multiplied by Stroke Volume (SV)."
+      },
+      {
+        "question": "Describe a 'Thready pulse' and its clinical significance.",
+        "answer": "A Thready pulse is characterized by a pulse pressure (PP) less than 30 mmHg. It suggests low Cardiac Output (C.O.), often seen in conditions like hypovolemic or cardiogenic shock, where SBP decreases and DBP increases due to peripheral vasoconstriction."
+      },
+      {
+        "question": "Describe a 'Bounding pulse' and its clinical significance.",
+        "answer": "A Bounding pulse is characterized by a pulse pressure (PP) greater than 60 mmHg. It suggests high Stroke Volume (SV) and Cardiac Output (C.O.), often due to conditions that increase SBP and decrease DBP (due to peripheral vasodilation)."
+      },
+      {
+        "question": "List physiological causes of a Bounding pulse.",
+        "answer": "Pregnancy (due to increased plasma volume)."
+      },
+      {
+        "question": "List cardiovascular causes of a Bounding pulse.",
+        "answer": "Aortic regurgitation, Mitral regurgitation, Patent Ductus Arteriosus (PDA)."
+      },
+      {
+        "question": "List non-cardiovascular causes of a Bounding pulse.",
+        "answer": "Hyperthyroidism, Severe anemia, B1 deficiency, Arteriovenous (AV) fistula, Paget's disease (AV fistula in bone)."
+      },
+      {
+        "question": "How does severe anemia contribute to a Bounding pulse?",
+        "answer": "Severe anemia leads to hypoxia, causing systemic vasodilation (decreased Peripheral Vascular Resistance, PVR), which increases Cardiac Output (C.O.) and thus Stroke Volume (SV), resulting in a Bounding pulse."
+      },
+      {
+        "question": "How does B1 deficiency contribute to a Bounding pulse?",
+        "answer": "B1 (Thiamine) normally promotes Nitric Oxide (N.O.) which maintains vascular tone. Deficiency leads to decreased vascular tone, decreased PVR, and increased C.O., resulting in a Bounding pulse."
+      },
+      {
+        "question": "What is the most sensitive parameter to assess fluid status when examining a pulse?",
+        "answer": "Pulse volume. (Subjective assessment is considered unreliable)."
+      },
+      {
+        "question": "What does a palpable artery wall suggest during pulse examination?",
+        "answer": "A palpable artery wall suggests Arteriosclerosis or Atherosclerosis. (Normally, the artery wall is not palpable)."
+      },
+      {
+        "question": "What does asymmetrical pulse suggest?",
+        "answer": "Asymmetrical pulse suggests unilateral obstruction."
+      },
+      {
+        "question": "What does the absence of distal pulses suggest?",
+        "answer": "The absence of distal pulses suggests Peripheral Ischemic Disease (P.I.D.)."
+      },
+      {
+        "question": "What is 'Radiofemoral delay' and what does its presence indicate?",
+        "answer": "Radiofemoral delay is when the femoral pulse is felt *after* the radial pulse, instead of the normal sequence (Carotid -> Brachial -> Femoral -> Radial). Its presence indicates an obstruction of the aorta."
+      },
+      {
+        "question": "What is the normal sequence of pulse palpation after systole?",
+        "answer": "Carotid -> Brachial -> Femoral -> Radial."
+      },
+      {
+        "question": "If bilateral radiofemoral delay is present (both femoral pulses felt after both radial pulses), where is the likely aortic obstruction?",
+        "answer": "The likely aortic obstruction is at point ①, distal to the Left Subclavian artery."
+      },
+      {
+        "question": "If right-sided radiofemoral delay is present (right femoral pulse felt after right radial pulse), where is the likely aortic obstruction?",
+        "answer": "The likely aortic obstruction is at point ②, proximal to the Right Subclavian artery."
+      }
+    ]
+  },
+  {
+    "page_num": 15,
+    "flashcards": [
+      {
+        "question": "What are the four main components of a normal carotid pulse waveform?",
+        "answer": "The four main components are the Percussion wave (LV pressure transmission), Tidal wave (blood ejection), Dicrotic notch (suction effect), and Dicrotic wave (back pressure from small vessels)."
+      },
+      {
+        "question": "Describe an Anacrotic pulse and its primary cause.",
+        "answer": "An Anacrotic pulse is characterized by a low amplitude, late peak, and a slow ascending limb (often described as 'parvus et tardus'). It is primarily caused by severe Aortic Stenosis."
+      },
+      {
+        "question": "What is Pulsus Bisferiens and what conditions cause it?",
+        "answer": "Pulsus Bisferiens is a carotid pulse waveform with two distinct peaks during systole. It is caused by severe Aortic Regurgitation (often with Aortic Stenosis) or Hypertrophic Obstructive Cardiomyopathy (HOCM)."
+      },
+      {
+        "question": "Under what clinical circumstances might the Dicrotic wave become clinically palpable or increased in amplitude?",
+        "answer": "The Dicrotic wave can become increased in amplitude and clinically palpable in severe shock or low cardiac output states, often due to increased peripheral vascular resistance (PVR)."
+      }
+    ]
+  },
+  {
+    "page_num": 16,
+    "flashcards": [
+      {
+        "question": "What is Pulsus Alternans and what is its primary cause?",
+        "answer": "Pulsus Alternans is a regular alteration of pulse amplitude (e.g., strong beat followed by a weak beat). Its primary cause is left ventricular systolic failure."
+      },
+      {
+        "question": "How is Pulsus Paradoxus defined clinically?",
+        "answer": "Pulsus Paradoxus is defined as a drop in systolic blood pressure (SBP) during inspiration that is greater than 10 mmHg compared to the SBP during expiration."
+      },
+      {
+        "question": "Name three cardiovascular causes of Pulsus Paradoxus.",
+        "answer": "Cardiovascular causes of Pulsus Paradoxus include cardiac tamponade (pericardial effusion compressing the RV), constrictive pericarditis (stiff pericardium), and restrictive cardiomyopathy (stiff myocardium)."
+      },
+      {
+        "question": "What are some non-cardiovascular causes that can lead to Pulsus Paradoxus?",
+        "answer": "Non-cardiovascular causes include any condition leading to hyperventilation (e.g., COPD, asthma, obesity, pulmonary embolism, metabolic acidosis), SVC obstruction, and hypovolemia."
+      }
+    ]
+  },
+  {
+    "page_num": 17,
+    "flashcards": [
+      {
+        "question": "How is Jugular Venous Pressure (JVP) typically measured?",
+        "answer": "JVP is measured using a two-scale technique: JVP = (distance from sternal angle to upper edge of JVP) + 5 cm H₂O. The normal range is 5-8 cm H₂O."
+      },
+      {
+        "question": "Why is the Internal Jugular Vein (IJV) preferred over the External Jugular Vein (EJV) for JVP measurement?",
+        "answer": "IJV is preferred because it is in a straight line with the Right Atrium, lacks valves, and is less innervated by the sympathetic system, ensuring more accurate reflection of RA pressures."
+      },
+      {
+        "question": "What does the 'a' wave in the JVP waveform represent, and what causes an absent 'a' wave?",
+        "answer": "The 'a' wave represents atrial contraction. An absent 'a' wave occurs when there is ineffective or asynchronous contraction of the right atrial fibers, most commonly seen in Atrial Fibrillation (A-fib)."
+      },
+      {
+        "question": "What is a 'Cannon a-wave' and what are its common causes?",
+        "answer": "A Cannon a-wave occurs when the right atrium contracts against a closed tricuspid valve (i.e., RA and RV contract simultaneously). Common causes include Junctional rhythm, PSVT, and Complete A.V. Block."
+      }
+    ]
+  },
+  {
+    "page_num": 18,
+    "flashcards": [
+      {
+        "question": "What are the primary causes of an absent x-descent in the JVP waveform?",
+        "answer": "An absent x-descent occurs when the right atrial (RA) pressure does not fall during atrial relaxation/systole, meaning the RA is not empty. Common causes include Tricuspid Regurgitation and RA thrombus (often due to AFIB induced stasis)."
+      },
+      {
+        "question": "What is Friederich's Sign and what does it indicate?",
+        "answer": "Friederich's Sign refers to a rapid y-descent in the JVP. It indicates that right atrial venous filling occurs with increased pressure (a large v-wave), causing blood to rapidly move into the right ventricle as soon as the tricuspid valve opens. It is associated with causes of a large v-wave."
+      },
+      {
+        "question": "What is Kussmaul Sign and what conditions is it typically associated with?",
+        "answer": "Kussmaul Sign is a paradoxical rise in JVP during inspiration, instead of the normal fall. It indicates severely decreased right atrial compliance. It is associated with Constrictive Pericarditis, Restrictive Cardiomyopathy, Severe Tricuspid Stenosis, and Right Ventricular Failure, but notably *not* cardiac tamponade."
+      },
+      {
+        "question": "What is the only cause of an absent y-descent in the JVP waveform?",
+        "answer": "The only cause of an absent y-descent is cardiac tamponade, where the right ventricle is fully compressed, preventing blood from moving into it during the passive filling phase."
+      }
+    ]
+  },
+  {
+    "page_num": 19,
+    "flashcards": [
+      {
+        "question": "List two cardiovascular and two non-cardiovascular causes for an absent apex beat.",
+        "answer": "CVS causes: Pericardial disease (effusion, tamponade, calcific CP), Dextrocardia. Non-CVS causes: Emphysema, Pleural Effusion, Apex behind rib, Obesity."
+      },
+      {
+        "question": "What is the difference between a Hyperdynamic Apex and a Sustained/Heaving Apex?",
+        "answer": "A Hyperdynamic Apex is palpable for up to 2/3 of systole due to large LV blood volume (high CO states). A Sustained/Heaving Apex is palpable for the full systole due to LV resistance (e.g., Aortic Stenosis, severe HTN)."
+      },
+      {
+        "question": "What does a \"Double Cardiac Apex\" signify?",
+        "answer": "A Double Cardiac Apex indicates two palpable impulses, which can be due to a Left Ventricular Aneurysm (post-MI, where the apex and necrotic area are both palpable) or the palpation of S4 alongside the apex (e.g., in HOCM)."
+      }
+    ]
+  },
+  {
+    "page_num": 20,
+    "flashcards": [
+      {
+        "question": "What are the four main auscultation sites for heart valves and their locations?",
+        "answer": "1. Pulmonary valve: Left second intercostal space, upper sternal border.\n2. Aortic valve: Right second intercostal space, upper sternal border.\n3. Mitral valve: Left fifth intercostal space, just medial to mid-clavicular line.\n4. Tricuspid valve: Left fourth intercostal space, lower left sternal border."
+      },
+      {
+        "question": "What causes the S1 heart sound, and where is it best heard?",
+        "answer": "S1 is caused by the closure of the AV (Mitral & Tricuspid) valves due to ventricular contraction. It is mainly contributed by the mitral valve and is best heard at the mitral area (LV Apex) with a high pitch."
+      },
+      {
+        "question": "List factors that can lead to a soft S1 heart sound.",
+        "answer": "Factors causing a soft S1 include: weak ventricular contraction (e.g., LVF, RVF, DCMP, VSD), AV leaflets not striking each other (e.g., MR, TR), calcification of leaflets (even in MS & TS), increased ventricle blood (e.g., AR, PR), increased wall thickness (e.g., LVH), increased air in lungs (emphysema), increased fat on chest wall (obesity), and bradycardia (prolonged filling, leaflets shift to close position)."
+      },
+      {
+        "question": "What types of murmurs are typically heard at the Aortic Area?",
+        "answer": "At the Aortic Area, a Systolic Murmur can indicate Aortic Stenosis, Flow Murmur (physiological), or Aortic Valve Sclerosis. A Diastolic Murmur at the Left Sternal Border (near the aortic area) can indicate Aortic Regurgitation or Pulmonic Regurgitation."
+      }
+    ]
+  },
+  {
+    "page_num": 21,
+    "flashcards": [
+      {
+        "question": "What causes the S2 heart sound and its normal components?",
+        "answer": "The S2 heart sound is caused by the closure of the semilunar valves: Aortic (A2) and Pulmonary (P2)."
+      },
+      {
+        "question": "Why does A2 normally precede P2, and where is S2 best heard?",
+        "answer": "A2 precedes P2 because the left ventricle (LV) is more muscular and has a shorter ejection time than the right ventricle (RV). S2 is a high-pitched sound, best heard with the diaphragm, particularly at the pulmonary area (just left to the sternum in the 2nd ICS)."
+      },
+      {
+        "question": "How does inspiration affect the physiological splitting of S2?",
+        "answer": "During inspiration, increased right heart blood supply prolongs RV ejection time, delaying P2 and widening the S2 split (A2 is heard before a more delayed P2)."
+      },
+      {
+        "question": "How does expiration affect the physiological splitting of S2?",
+        "answer": "During expiration, decreased right heart blood supply shortens RV ejection time, causing P2 to occur earlier, which narrows or abolishes the S2 split (P2 moves closer to A2 or merges)."
+      },
+      {
+        "question": "What characterizes a Wide & Variable S2 Split, and what are some common causes?",
+        "answer": "A split greater than 60ms that changes with respiration. Common causes include early A2 (e.g., VSD, Mitral Regurgitation) or late P2 (e.g., Pulmonary Stenosis, Right Bundle Branch Block, RV Failure)."
+      },
+      {
+        "question": "Describe a Reverse (Paradoxical) S2 Split and its respiratory pattern.",
+        "answer": "In a Reverse (Paradoxical) S2 Split, P2 occurs before A2. The split paradoxically widens during expiration and narrows or becomes single during inspiration."
+      },
+      {
+        "question": "What are common causes of a Reverse (Paradoxical) S2 Split?",
+        "answer": "Common causes are conditions that delay A2, such as Aortic Stenosis, Left Ventricular Failure, Systemic Hypertension, or Left Bundle Branch Block (LBBB)."
+      },
+      {
+        "question": "What defines a Wide & Fixed S2 Split, and what is its classic cause?",
+        "answer": "A split greater than 60ms with no variation during respiration. The classic cause is an Atrial Septal Defect (ASD)."
+      },
+      {
+        "question": "Explain the mechanism behind a Wide & Fixed S2 Split in ASD.",
+        "answer": "In ASD, a left-to-right shunt causes consistent volume overload in the right ventricle, prolonging RV ejection time and delaying P2. This consistent delay, regardless of respiratory phase, results in a wide and fixed split."
+      }
+    ]
+  }
+]

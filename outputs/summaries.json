@@ -1,0 +1,74 @@
+[
+  {
+    "page_num": 2,
+    "summary": "Cardiac potentials involve two types of cells: excitable (pacemaker) and contractile myocardium. Pacemaker cells (SAN, AVN) exhibit auto-excitability with a restless membrane and distinct action potential phases (Phase 4 prepotential, Phase 0 Ca2+ depolarization). Contractile myocytes have a stable resting potential and undergo Na+ depolarization, a Ca2+ plateau, and K+ repolarization, leading to contraction via functional syncytium. The heart's conduction system, led by the SA node, ensures synchronized contraction, with the AV node causing a crucial delay. ECG waves (P, QRS, T) reflect these electrical events, indicating atrial and ventricular depolarization and repolarization."
+  },
+  {
+    "page_num": 3,
+    "summary": "This page provides a comprehensive overview of the cardiac cycle, detailing its phases, timing, and associated volumes like EDV, ESV, and SV. It introduces key diagnostic tools such as Pressure-Volume (P-V) graphs and Wigger's diagrams, explaining their components, physiological correlations (e.g., heart sounds to ECG waves), and formulas like Ejection Fraction. Furthermore, the material delves into the characteristic alterations in P-V loops and hemodynamics observed in common valvular heart diseases, including aortic and mitral stenosis and regurgitation, highlighting specific changes in pressures, volumes, and phases."
+  },
+  {
+    "page_num": 4,
+    "summary": "This page details Cardiac Output (CO), defined as blood pumped per minute (SV x HR). It covers factors influencing CO: Preload (venous return, EDV), Contractility (myocardial health), and Afterload (SVR). Measurement methods like Fick's principle and echocardiography are noted. The distribution of CO and oxygen consumption across organs is presented, highlighting the liver and kidney. Cardiac Index (CO/BSA) is introduced as a key CVS function assessment. Autoregulation, maintaining constant organ blood flow, is explained, with a unique pulmonary response to hypoxia. Postural changes and Starling/cardiac function curves illustrating physiological responses are also discussed."
+  },
+  {
+    "page_num": 5,
+    "summary": "This page details blood vessel physiology, outlining the circulatory organization from the heart through various vessel types. It highlights the aorta's elastic properties (Windkiesel effect), arterioles as key resistance vessels contributing maximum SVR, and capillaries as exchange sites. Veins are identified as capacitance vessels storing 55% of blood. Starling forces (hydrostatic and oncotic pressures) are explained as determinants of fluid movement across capillaries, with imbalances leading to edema. Hemodynamics covers flow rate, Ohm's law, and Poiseuille-Hagen's law (R ∝ 1/r^4), along with resistance calculations for series and parallel vessels, emphasizing arterioles' role in TPR and viscosity's dependence on hematocrit."
+  },
+  {
+    "page_num": 6,
+    "summary": "This page details blood pressure physiology, defining arterial BP, pulse pressure, and mean arterial pressure (MAP), along with direct and indirect measurement methods, Korotkoff sounds, and the auscultatory gap. It outlines normal pressures within heart chambers and the significance of pulmonary capillary wedge pressure (PCWP). Key physical principles like Reynolds Number (flow types) and Laplace's Law (wall tension) are explained with clinical applications. Finally, it describes the multi-tiered regulation of blood pressure, including immediate neural mechanisms (baroreceptor reflex), intermediate responses, and long-term renal control."
+  },
+  {
+    "page_num": 7,
+    "summary": "This page details experiments on carotid sinus baroreceptors, showing how changes in pressure affect sympathetic and parasympathetic activity, thus altering blood pressure and heart rate. Clinical applications include understanding orthostatic hypotension and using carotid massage for PSVT. Other cardiovascular reflexes like Bezold-Jarisch, Cushing, and Bainbridge are also noted. Chemical control of BP involves potent vasoconstrictors (e.g., Urotensin, Endothelin, Vasopressin, Angiotensin-II) and vasodilators (e.g., CGRP, NO, Natriuretic Peptides like ANP and BNP). Chemoreceptors and the CNS ischemic response provide secondary and tertiary BP regulation, respectively."
+  },
+  {
+    "page_num": 9,
+    "summary": "Page 9 outlines the five cardinal symptoms of cardiovascular disease: breathlessness, syncope, angina, palpitation, and edema, noting that four or more suggest a diagnosis. It details the approach to breathlessness, differentiating cardiac from respiratory causes, emphasizing symptom changes with exertion, associated symptoms, and the utility of G PRO-BNP as a rapid, specific, and prognostic ER test for heart failure. The approach to chest pain covers its common causes (GERD/Gastritis) versus dreaded causes (Angina). Angina is defined by site, character, radiation, relation to exertion/rest, and relief with sublingual nitrates, stemming from an imbalance in myocardial demand and supply. Clinical subtypes like unstable and chronic stable angina are also discussed."
+  },
+  {
+    "page_num": 10,
+    "summary": "Page 10 outlines Prinzmetal's Angina, palpitation, and edema. Prinzmetal's Angina is vasospastic angina, often idiopathic, presenting as episodic chest pain unrelated to exertion, typically at night. Diagnosis involves transient ST-changes on ECG and intracoronary acetylcholine challenge; calcium channel blockers are the treatment of choice. Palpitation is the unpleasant awareness of one's heartbeat, caused by rate/rhythm disorders (arrhythmias) or hyperdynamic states. Edema, excess fluid accumulation, is graded from ankle to anasarca, with causes including cardiac, hepatic, and renal dysfunction, differentiated by site, diurnal variation, and associated symptoms."
+  },
+  {
+    "page_num": 11,
+    "summary": "This page outlines the approach to differentiating Syncope from Seizure, detailing key differences in loss of consciousness, definition, relation to posture, preceding and during episode symptoms, post-episode effects, risk of incontinence, and patient recall. It also describes the assessment methods for suspected Cardiovascular System (CVS) disorders, including clinical examination, ECG, and ECHO with colored Doppler, highlighting their specific uses. Finally, it classifies CVS disorders into Functional, Structural, and Vascular categories, providing examples for each and noting Heart Failure as a common endpoint."
+  },
+  {
+    "page_num": 13,
+    "summary": "This page details the examination of the arterial pulse, emphasizing the three-finger method and assessment at radial/femoral (periphery) and carotid (central) sites. It thoroughly covers pulse rate, defining normal, bradycardia (<60/min), and tachycardia (>100/min), along with their physiological and pathological causes. Special attention is given to Relative Bradycardia (Fagetis Sign) and its infectious/non-infectious etiologies. The document also explains pulse rhythm, differentiating between regularly regular, regularly irregular (e.g., Pulsus Bigemini), and irregularly irregular (e.g., Atrial Fibrillation) rhythms, including the concept of pulse deficit."
+  },
+  {
+    "page_num": 14,
+    "summary": "This section details the assessment of various pulse characteristics, focusing primarily on pulse pressure (PP). It defines PP as SBP - DBP, with a normal range of 30-60 mmHg, and explains its determination by Cardiac Output. Abnormalities include 'Thready pulse' (PP < 30 mmHg), indicative of low C.O. (e.g., shock), and 'Bounding pulse' (PP > 60 mmHg), indicative of high C.O. or SV. Causes for bounding pulse are categorized into physiological (pregnancy), cardiovascular (aortic/mitral regurgitation, PDA), and non-cardiovascular (hyperthyroidism, severe anemia, B1 deficiency, AV fistula, Paget's disease). The section also covers other pulse characteristics: volume (most sensitive for fluid status), condition of vessel wall (palpable suggests arteriosclerosis), symmetry (asymmetry suggests obstruction), distal pulses (absence suggests Peripheral Ischemic Disease), and radiofemoral delay. Radiofemoral delay, normally absent, indicates aortic obstruction, with specific patterns suggesting different locations of the obstruction."
+  },
+  {
+    "page_num": 15,
+    "summary": "The carotid pulse waveform, generated by pressure changes in the external carotid artery, consists of a Percussion wave, Tidal wave, Dicrotic notch, and Dicrotic wave. Normally, the percussion and tidal waves are close, and the dicrotic wave is impalpable. Abnormal waveforms include the Anacrotic pulse (low amplitude, late peak, 'parvus et tardus') seen in severe aortic stenosis. An increased, palpable Dicrotic wave can occur in severe shock. Pulsus Bisferiens, characterized by two systolic peaks, is found in severe aortic regurgitation or hypertrophic obstructive cardiomyopathy."
+  },
+  {
+    "page_num": 16,
+    "summary": "Page 16 details two significant pulse abnormalities: Pulsus Alternans and Pulsus Paradoxus. Pulsus Alternans is characterized by a regular alteration of pulse amplitude, primarily stemming from left ventricular systolic failure. Pulsus Paradoxus is defined by a systolic blood pressure drop exceeding 10 mmHg during inspiration compared to expiration, resulting from impaired left ventricular filling. Its causes are diverse, including non-cardiovascular factors like hyperventilation, SVC obstruction, and hypovolemia, as well as cardiovascular conditions such as cardiac tamponade, constrictive pericarditis, and restrictive cardiomyopathy, which impede cardiac relaxation or dilation."
+  },
+  {
+    "page_num": 17,
+    "summary": "This page details the measurement and interpretation of Jugular Venous Pressure (JVP), which reflects right atrial pressure. It explains the two-scale measurement technique (JVP = x + 5 cm H₂O) and why the Internal Jugular Vein (IJV) is preferred. The normal JVP range is 5-8 cm H₂O. Key JVP waveforms (a, c, x, v, y) are described in relation to the cardiac cycle. A significant portion focuses on 'a' wave abnormalities: absent 'a' wave (e.g., A-fib), large 'a' wave (e.g., tricuspid stenosis, RVH, pulmonary hypertension), and cannon 'a' wave (e.g., junctional rhythm, PSVT, complete AV block), outlining their mechanisms and causes."
+  },
+  {
+    "page_num": 18,
+    "summary": "This page details various abnormalities of the Jugular Venous Pulse (JVP) waveforms. It explains x-descent abnormalities, including absent x-descent (e.g., tricuspid regurgitation, RA thrombus) and deep x-descent (e.g., tamponade, constrictive pericarditis). y-descent abnormalities cover rapid y-descent (Friederich's Sign), slow y-descent (e.g., tricuspid stenosis), and absent y-descent (tamponade). The text also describes v-wave abnormalities, Kussmaul Sign (paradoxical JVP rise with inspiration), the Hepatojugular reflex, and Occult Right Ventricular Failure."
+  },
+  {
+    "page_num": 19,
+    "summary": "The cardiac apex, normally palpable at the left 5th intercostal space medial to the mid-clavicular line, represents localized left ventricular contraction over a 2.5 cm² area during the first third of systole. Its absence can stem from cardiovascular causes like pericardial disease (effusion, tamponade, calcific CP) or dextrocardia, and non-cardiovascular causes such as emphysema, pleural effusion, or obesity. Abnormalities include a Hyperdynamic Apex (high CO states), Sustained/Heaving Apex (resistance, e.g., aortic stenosis), Diffused Apex (weak LV contractions, e.g., dCMP), and Double Cardiac Apex (e.g., LV aneurysm, HOCM)."
+  },
+  {
+    "page_num": 20,
+    "summary": "Heart sounds are primarily produced by the closure of heart valves, with specific auscultation sites for the pulmonary, aortic, mitral, and tricuspid valves (APTM). Various murmurs, categorized by timing (systolic/diastolic) and location, indicate underlying cardiac conditions like stenosis or regurgitation. The first heart sound (S1) results from the closure of the AV valves (mitral and tricuspid), predominantly the mitral valve, and is best heard at the mitral area with a high pitch. Its intensity can be affected by factors such as ventricular contraction strength, AV leaflet conditions (calcification, integrity), chest wall characteristics, heart rate, and PR interval."
+  },
+  {
+    "page_num": 21,
+    "summary": "The S2 heart sound is produced by the closure of the aortic (A2) and pulmonary (P2) semilunar valves, with A2 normally preceding P2 due to the left ventricle's shorter ejection time. Physiologically, S2 splitting widens during inspiration and narrows or disappears during expiration due to respiratory variations in right ventricular filling and ejection time. Abnormal S2 splits include wide and variable (e.g., Right Bundle Branch Block, VSD), paradoxical/reverse (e.g., Left Bundle Branch Block, Aortic Stenosis), and wide and fixed (e.g., Atrial Septal Defect), each indicating specific underlying cardiac conditions related to altered ventricular ejection times or electrical conduction. S2 is a high-pitched sound best auscultated with the diaphragm."
+  }
+]
